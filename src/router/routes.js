@@ -3,8 +3,14 @@ const routes = [
     path: '/',
     component: () => import('@/layouts/MainLayout.vue'),
     children: [
-      { path: '', component: () => import('@/pages/IndexPage.vue') },
-      { path: 'second', component: () => import('@/pages/SecondPage.vue') },
+      { 
+        path: '', 
+        component: () => import('@/pages/IndexPage.vue') 
+      },
+      { 
+        path: 'usuarios', 
+        component: () => import('@/pages/UsuariosPage.vue') 
+      },
     ],
   },
 
